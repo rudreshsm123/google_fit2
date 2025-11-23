@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id">661274783330-akabju6h81s2jocura3m14hs1m4ev5nr.apps.googleusercontent.com</string>
+    <string name="firebase_database_url">https://health-fit-tracker-478212.firebaseio.com</string>
+    <string name="google_api_key">YOUR_GOOGLE_API_KEY</string>
+    <string name="google_app_id">1:661274783330:android:YOUR_ANDROID_APP_ID</string>
+    <string name="google_crash_reporting_api_key">YOUR_CRASH_REPORTING_API_KEY</string>
+    <string name="google_storage_bucket">health-fit-tracker-478212.appspot.com</string>
+    <string name="project_id">health-fit-tracker-478212</string>
+    
+    <!-- Google Sign-In Configuration -->
+    <string name="server_client_id">888963758358-54h43knedbsn58ocejgfropik77ii1ol.apps.googleusercontent.com</string>
+    
+    <string-array name="google_fit_scopes">
+        <item>https://www.googleapis.com/auth/fitness.activity.read</item>
+        <item>https://www.googleapis.com/auth/fitness.heart_rate.read</item>
+        <item>https://www.googleapis.com/auth/fitness.location.read</item>
+        <item>https://www.googleapis.com/auth/fitness.body.read</item>
+    </string-array>
+</resources>
